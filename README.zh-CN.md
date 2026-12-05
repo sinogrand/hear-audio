@@ -37,6 +37,8 @@ python scripts/compare.py takeA.mp3 takeB.mp3 --out reports/
 
 作为代理技能：本目录是一个标准 skill，`SKILL.md` 说明了何时以及如何调用它。把文件夹放进代理的 skills 目录，或直接让代理读取本仓库。
 
+另附三层证据验收规范——L1 机器测量 → L2 AI 推断 → L3 人工听感，见 [`references/music-review.md`](references/music-review.md)。
+
 ## 局限
 
 只有客观测量。旋律、音色与情感仍需人耳。ASR 差异只是排查线索，不是演唱错误的证据。

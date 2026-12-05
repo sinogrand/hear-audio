@@ -37,6 +37,8 @@ python scripts/compare.py takeA.mp3 takeB.mp3 --out reports/
 
 As an agent skill: this folder is a standard skill — `SKILL.md` describes when and how an agent should use it. Drop the folder into your agent's skills directory, or point the agent at this repo.
 
+It also ships a three-layer acceptance format — L1 machine facts → L2 AI inference → L3 human sign-off — in [`references/music-review.md`](references/music-review.md).
+
 ## Limits
 
 Objective measurements only. Melody, timbre and emotion still need a human ear. ASR differences are review pointers, not proof of a singing error.

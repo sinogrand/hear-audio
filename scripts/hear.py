@@ -293,11 +293,11 @@ def interpretations(m):
     crest = m["basic"].get("crest_factor_db")
     if lufs is not None:
         if lufs < -20:
-            out.append("Overall level is quiet (%.1f LUFS); fine for a raw take, needs mastering for release." % lufs)
+            out.append("Overall level is quiet (%.1f LUFS); typical of a raw take or an unmastered mix." % lufs)
         elif lufs > -8:
-            out.append("Overall level is very hot (%.1f LUFS); likely heavily limited - risks listener fatigue and streaming platform loudness pull-down." % lufs)
+            out.append("Overall level is very hot (%.1f LUFS); likely heavily limited - risks listener fatigue and platform loudness pull-down." % lufs)
         else:
-            out.append("Integrated loudness %.1f LUFS is within a normal streaming range (target typically about -14 LUFS)." % lufs)
+            out.append("Integrated loudness %.1f LUFS. Platforms often normalize toward about -14 LUFS, but target loudness is a per-project decision - compare against the target only if one is specified." % lufs)
     if tp is not None and tp > -1.0:
         out.append("True peak %.1f dBTP is above -1.0 dBTP; risk of inter-sample clipping on lossy encoders." % tp)
     if lra is not None:

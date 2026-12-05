@@ -45,7 +45,7 @@ Spectral centroid: 349 Hz
 
 ## Automatic notes (rule-based, not aesthetic judgement)
 
-- Overall level is quiet (-23.0 LUFS); fine for a raw take, needs mastering for release.
+- Overall level is quiet (-23.0 LUFS); typical of a raw take or an unmastered mix.
 - Very little energy above 6 kHz (1.6%); the mix may sound dull/muffled.
 - Sub-bass (20-60 Hz) carries 37.7% of energy; possible muddiness on small speakers.
 - Note: these are objective measurements only. Timbral beauty, emotion and vocal naturalness cannot be judged from numbers - a human or audio-capable model must make the final aesthetic call.

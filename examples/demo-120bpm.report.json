@@ -1,0 +1,91 @@
+{
+  "file": "demo-120bpm.wav",
+  "basic": {
+    "duration_s": 32.0,
+    "peak_dbfs": -1.41,
+    "rms_dbfs": -21.26,
+    "crest_factor_db": 19.85,
+    "clipped_samples": 0
+  },
+  "loudness": {
+    "lufs_integrated": -23.0,
+    "true_peak_dbtp": -1.31,
+    "lra_lu": 6.6,
+    "loudness_thresh_lufs": -33.0
+  },
+  "silence": {
+    "leading_silence_s": 0.0,
+    "trailing_silence_s": 0.0
+  },
+  "rhythm": {
+    "bpm": 123.0,
+    "confidence": 0.636
+  },
+  "spectrum": {
+    "bands": {
+      "sub_20_60": 0.3771,
+      "bass_60_250": 0.2362,
+      "lowmid_250_500": 0.3327,
+      "mid_500_2k": 0.0047,
+      "highmid_2k_6k": 0.0121,
+      "high_6k_11k": 0.0155
+    },
+    "spectral_centroid_hz": 349.1
+  },
+  "loudness_curve": [
+    -25.0,
+    -24.9,
+    -25.0,
+    -24.9,
+    -24.9,
+    -24.9,
+    -25.0,
+    -24.9,
+    -24.9,
+    -24.9,
+    -24.9,
+    -24.9,
+    -25.0,
+    -24.9,
+    -25.0,
+    -25.0,
+    -19.3,
+    -19.3,
+    -19.3,
+    -19.3,
+    -19.3,
+    -19.3,
+    -19.3,
+    -19.3,
+    -19.3,
+    -19.3,
+    -19.3,
+    -19.3,
+    -19.3,
+    -19.4,
+    -19.3,
+    -19.3
+  ],
+  "structure": {
+    "sections": [
+      {
+        "index": 1,
+        "start_s": 0.0,
+        "end_s": 16.0,
+        "mean_rms_dbfs": -24.9
+      },
+      {
+        "index": 2,
+        "start_s": 16.0,
+        "end_s": 32.0,
+        "mean_rms_dbfs": -19.3
+      }
+    ]
+  },
+  "notes": [
+    "Overall level is quiet (-23.0 LUFS); fine for a raw take, needs mastering for release.",
+    "Very little energy above 6 kHz (1.6%); the mix may sound dull/muffled.",
+    "Sub-bass (20-60 Hz) carries 37.7% of energy; possible muddiness on small speakers.",
+    "Note: these are objective measurements only. Timbral beauty, emotion and vocal naturalness cannot be judged from numbers - a human or audio-capable model must make the final aesthetic call."
+  ]
+}

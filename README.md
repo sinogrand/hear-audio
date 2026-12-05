@@ -1,5 +1,7 @@
 # hear-audio
 
+**English** | [简体中文](README.zh-CN.md)
+
 Give a text-only AI agent **ears**. Point it at an audio file; get back a structured acoustic report any LLM can read, plus waveform and spectrogram images, optional vocal transcription, and a diff against your lyric sheet.
 
 Built for cloud music/video agents (Meta Muse, ChatGPT, Claude, Codex, Qoder...) that produce or review audio but cannot play it.

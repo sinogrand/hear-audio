@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.cache*/
+hear-report/
+.DS_Store
+*.tmp
